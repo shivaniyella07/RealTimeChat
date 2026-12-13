@@ -1,0 +1,9 @@
+{
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@types/websocket": "^1.0.10",
+    "websocket": "^1.0.35"
+  }
+}
